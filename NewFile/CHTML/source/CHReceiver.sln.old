@@ -1,0 +1,39 @@
+Microsoft Visual Studio Solution File, Format Version 8.00
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "CHWarComm", "CHWarComm\CHWarComm.vcproj", "{24BC0BAD-94DB-449A-9C54-190A5A9E768B}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "CHWarGamePacket", "CHWarGamePacket\CHWarGamePacket.vcproj", "{0C64DA20-8B0B-40F4-947C-2A4FA0ECBAE2}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "CHReceiver", "CHReceiver\CHReceiver.vcproj", "{E6603912-30A8-4EF6-ACBB-BBF23EF57D1F}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfiguration) = preSolution
+		Debug = Debug
+		Release = Release
+	EndGlobalSection
+	GlobalSection(ProjectDependencies) = postSolution
+	EndGlobalSection
+	GlobalSection(ProjectConfiguration) = postSolution
+		{24BC0BAD-94DB-449A-9C54-190A5A9E768B}.Debug.ActiveCfg = Debug|Win32
+		{24BC0BAD-94DB-449A-9C54-190A5A9E768B}.Debug.Build.0 = Debug|Win32
+		{24BC0BAD-94DB-449A-9C54-190A5A9E768B}.Release.ActiveCfg = Release|Win32
+		{24BC0BAD-94DB-449A-9C54-190A5A9E768B}.Release.Build.0 = Release|Win32
+		{0C64DA20-8B0B-40F4-947C-2A4FA0ECBAE2}.Debug.ActiveCfg = Debug|Win32
+		{0C64DA20-8B0B-40F4-947C-2A4FA0ECBAE2}.Debug.Build.0 = Debug|Win32
+		{0C64DA20-8B0B-40F4-947C-2A4FA0ECBAE2}.Release.ActiveCfg = Release|Win32
+		{0C64DA20-8B0B-40F4-947C-2A4FA0ECBAE2}.Release.Build.0 = Release|Win32
+		{E6603912-30A8-4EF6-ACBB-BBF23EF57D1F}.Debug.ActiveCfg = Debug|Win32
+		{E6603912-30A8-4EF6-ACBB-BBF23EF57D1F}.Debug.Build.0 = Debug|Win32
+		{E6603912-30A8-4EF6-ACBB-BBF23EF57D1F}.Release.ActiveCfg = Release|Win32
+		{E6603912-30A8-4EF6-ACBB-BBF23EF57D1F}.Release.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+	EndGlobalSection
+	GlobalSection(ExtensibilityAddIns) = postSolution
+	EndGlobalSection
+EndGlobal

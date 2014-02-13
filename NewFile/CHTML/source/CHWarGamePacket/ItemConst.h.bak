@@ -1,0 +1,463 @@
+#ifndef _CITEMCONST_H_
+#define _CITEMCONST_H_
+
+class CItemConst {
+
+public :
+
+		// 기동및 탑재 객체.
+	enum TObjectType {
+
+		// 기동 및 탑재 객체.
+		SHIP=1,
+		SUBMARINE=2,
+		VEHICLE=3,
+		AIRCRAFT=4,
+		BASE=5,
+		UNIT=6,        // 0517 이태경 추가
+
+		MANEUVER=7,// 연동용 변수....
+
+		// 탐지장비. 2004.05.25 YSJ
+        RADAR=100,
+        SONAR=101,
+        SONOBUOY=102,
+        IFFQUESTION=103,
+        IFFANSWER=104,
+        MAD=105,
+        ISAR=106,
+        VISUAL=107,
+        ES=108,
+        EA=109,
+        EMCON=110,
+        IRDS=111,    // 2004.05.10 YSJ
+
+		// 무장장비. 이보영 2004.05.13 추가 수정
+		GUN = 200,               // 함포 포대
+		SEAGUN = 210,            // 해안포 포대(현재 미사용. 함포와 동일하기때문)
+		DEPTHCHARGE = 220,       // 폭뢰 투하대
+		ROCKET = 230,            // 로켓 발사대
+		BOMB = 240,              // 폭탄 발사대
+		AIRGUN = 250,            // 기총 발사대
+		RIFLE = 260,             // 소병기
+		MINE = 270,              // 2004.05.11 정재욱 추가
+        CIWS = 280,              // 근접방어무기체계 발사대 2004.05.11 정재욱 추가
+		DEPTH = 290,             // 폭뢰 탄(기동) 2004.05.23 이보영
+        TNT = 295,               // 특수전팀 TNT 정재욱 추가 2004. 05. 17
+
+		MISSILELAUNCHER = 300,    // 미사일 발사대 2004.05.18 이보영 추가 수정
+		MISSILE = 30,             // 미사일
+		TORPEDOLAUNCHER = 350,    // 어뢰 발사대
+		TORPEDO = 31,             // 어뢰
+
+		// 이용근 : 2004-05-10(월) : 군수품.
+		MUNITIONS = 400,
+
+		COMM_MAST = 500,
+		COMM_VI=510,
+		COMM_WIRE=520,
+		SOUND_EFFECT=530	// 통신장비 5월 27일 추가
+	};
+
+	// 2004.05.04 YSJ
+	enum TRadarType {
+		SM = 0,
+		AM = 1
+	};
+	// 항공기 소분류.
+	// 이유선 2004년 5월 21일 추가.
+	enum TAirCraftCat{
+
+		AIRT_HELO = 1,
+		AIRT_JET = 2,
+		AIRT_PROP = 3
+
+	};
+// 항공기 타입(고정익, 회전익) 2004.05.01 YSJ
+	enum TAirCraftType { 
+		
+		FIXED_WING=0, 
+		ROTARY_WING=1 
+	
+	};
+
+
+// 항공기 2004.06.01 이유선 변경.
+	enum TAirCraftType { 
+	
+		AIR_AH = 1,			// 공격헬기.
+		AIR_ATT = 2,		// 공격기.
+		AIR_BOOM = 3,		// 폭격기.
+		AIR_EA = 4,			// 전자전기.
+		AIR_EWA = 5,		// 조기경보기.
+		AIR_FIGHT = 6,		// 전투기.
+		AIR_GH = 7,			// 일반헬기.
+		AIR_HIFR = 8,		// 공중급유기.
+		AIR_PA = 9,			// 해상초계기.
+		AIR_RA = 10,		// 정찰기.
+		AIR_SH = 11,		// 해상작전헬기.
+		AIR_TA = 12,		// 수송기.
+		AIR_TR = 13,		// 훈련기.
+		AIR_UAV = 14		// 무인항공기.
+
+	};
+
+	// 잠수함 분류.
+	// 이유선 2004년 5월 31일 추가.
+	enum TSubClass{
+		DIESEL_SUBMARINE = 1,	// 디젤 잠수함.
+		NUCLEAR_SUBMARINE = 2	// 핵 잠수함.
+
+	};
+
+
+	// 잠수함 유형.
+	// 이유선 2004년 5월 21일 추가.
+	enum TSubType{
+
+		SUBT_SS = 1,
+		SUBT_SSM = 2
+
+	};
+
+
+	// 함정 유형.
+	// 이유선 2004년 5월 21일 추가.
+	enum TShipType { 
+
+		SHT_DDH = 1,
+		SHT_FF = 2,
+		SHT_FFL = 3,
+		SHT_FISH = 4,
+		SHT_LSF = 5,
+		SHT_LST = 6,
+		SHT_PB = 7,
+		SHT_PCC = 8,
+		SHT_PCF = 9,
+		SHT_PCS = 10,
+		SHT_PG = 11,
+		SHT_PKM = 12,
+		SHT_PT = 13,
+		SHT_PTG = 14,
+		SHT_AOE = 15,
+		SHT_LCVP = 16,
+		SHT_LCU = 17,
+		SHT_LCM = 18,
+		SHT_MHC = 19,
+		SHT_MLS = 20		
+
+	};
+
+
+	// 함정 대분류.
+	// 이유선 2004년 5월 31일 추가.
+
+	enum TShipClass{
+
+		BATTLE_SHIP = 1,	// 전투함.
+		SUPPLY_SHIP = 2,	// 지원함.
+		OTHER_SHIP = 3		// 기타함정
+
+	};
+
+
+	// 함정 소분류.
+	// 이유선 2004년 5월 31일 추가.
+	enum TShipCat{
+
+		DESTROYER = 1,				// 구축함.
+		ESCORT_SHIP = 2,			// 호위함.
+		PATROL_SHIP = 3,			// 초계함.
+		LANDING_SHIP = 4,			// 상륙함정.
+		MINE_LAYER = 5,				// 기뢰전함.
+		PATROL_BOAT = 6,			// 고속함정.
+		SUPPORT_SHIP = 7,			// 군수지원함.
+		LANDING_CRAFT_UTILITY = 8,	// 상륙지원정.
+		RESCUE_SHIP = 9,			// 구조함.
+		OCEAN_TUG = 10,				// 예인함.
+		SMALL_SUBMARINE_TENDER = 11,// 잠수정모함.
+		SURVEYING_SHIP = 12,		// 해양조사함.
+		AIR_CRAFT_CARRIER = 13,		// 항공모함.
+		BATTLE_CRUISER = 14,		// 순양함.
+		REST_SHIP = 99				// 기타함정.
+
+	};
+
+	// 함정의 태세
+	// 이유선 5월 29.
+	enum TAttitude{
+
+		SH_MISS = 1,	// 작전.
+		SH_READY = 2,	// 대기.
+		SH_REPAIR = 3,	// 수리.
+		SH_SUPPLY = 4,	// 보급.
+		SH_LOGIS = 5,	// 기동군수.
+		SH_HOLD = 6,	// 위치유지.
+		SH_MOVE = 7,	// 이동.
+		SH_FIRE = 8,	// 교전.
+		SH_RETRUN = 9,	// 복귀.
+		SH_FAULT = 10,	// 고장복귀.
+		SH_SERVICE = 11	// 정비.
+
+	};
+	// 기지 유형.
+	// 이유선 2004년 5월 21일 추가.
+	enum TBaseType{
+
+		BASE_RS = 1,	// 레이다 기지.
+		BASE_MS = 2,	// 미사일 기지.
+		BASE_AB = 3,	// 항공 기지.
+		BASE_NB = 4,	// 해군 기지.
+		BASE_GB = 5,		// 해안포 기지.
+		BASE_ND = 6	// 유형을 알수 없는기지.
+
+	};
+
+	// 전술기동의 종전/일제회전.
+	// 이유선 5월 21일 추가.
+	enum TTactics{
+		JONGJEON = 1,
+		ILJEA = 2
+	};
+
+	//
+	// 2004.05.13 YSJ
+	// 소나 분류
+	//
+	enum TSonarClass {
+		HULL_SONAR = 0,    // 선체 고정식 소나
+		CABLE_SONAR = 1,   // 함정 예인 소나
+		DIPPING_SONAR = 2  // 가변 수심 소나
+	};
+
+	// 소나 타입
+	enum TSonarType {
+		ACT = 0,           // 능동만 가능한 소나
+		PASS = 1,          // 수동만 가능한 소나
+		BOTH = 2           // 능/수동 모두 가능한 소나
+	};
+	// 2004.05.25 YSJ
+    enum TSensorType {
+        ST_RADAR,
+        ST_SONAR,
+        ST_MAD,
+        ST_ES,
+        ST_EA,
+        ST_IFF,
+        ST_IFFQUESTION,
+        ST_IFFANSWER };
+	
+	// 2004.05.04 YSJ
+    enum TRadarType {
+        SM = 0,
+        AM = 1
+    };
+	//
+	// 2004.05.12 YSJ
+	//
+	enum TDetectType {
+		ACT_DETECT = 0,     // 능동탐지
+		PASS_DETECT = 1     // 수동탐지
+	};
+
+	//2004.05.10 구창모 추가
+	//기뢰부설소해/중지 구분
+	enum TMineType {	
+		MINE_INSTALL = 0, //기뢰부설/소해 중지
+		MINE_SWEEP = 1,  //기뢰부설/소해
+		MINE_INSTALL_STOP,
+		MINE_SWEEP_STOP
+	};
+
+	//2004.05.10 구창모 추가
+	//기뢰타입및 종류 구분
+	enum TMineweaponType{
+		MOORED_MINE = 0, //계류기뢰
+		BOTTOM_MINE = 1 //해저기뢰
+	};
+
+	//2004.05.10 구창모 추가
+	//기뢰원 좌표 
+	enum TLocationType{
+		LOCATION_LONGITUDE = 0, // 좌표(경도).
+		LOCATION_LATITUDE = 1 //좌표(위도)
+	};
+
+	enum TFormationType{
+		FT_CROSS=1,
+		FT_LENGTH=2,
+		FT_WIDTH=3,
+		FT_DOUBLE=4
+	};
+
+	enum TModelType {
+
+		MT_ChungHae = 1,
+		MT_ChangJo21 = 2,
+		MT_FEDCMD = 3,
+
+		MT_CBS = 11,
+		MT_RESA = 12,
+		MT_AWSIM = 13
+
+	};
+	// 이유선 5월 6일 수정
+	// 기동구분.
+	enum TMoveType {
+
+
+		MT_STOP = 0,				// 기동중지.
+		MT_SALLY = 1,				// 출항.
+
+		MT_RETURN = 2,				// 귀환.
+		MT_MOVE = 3,				// 기동.
+
+		MT_ROUTE = 4,				// 경로기동.
+		MT_AREA = 5,				// 구역기동.
+
+		MT_ALIGN=6,					// 동조기동.
+		MT_COLLISION = 7,			// 충돌기동.
+
+		MT_TOW = 8,					// 예인기동.
+		MT_FORM=12,					// 진형성.
+
+		MT_FORMMOVE=9,				// 진형기동.
+		MT_RECHARGE=10,				// 충전.
+
+		MT_ORBIT=11,				// 선회기동.
+		MT_SINK=13,					// 침몰중.
+		MT_SINKED=14,					// 침몰.
+		MT_FORMADD=15,				// 진형성추가
+
+		MT_MAGIC=19,				// 매직.
+		MT_SUPPLY=20,				// 보급.
+		MT_RECOVER=21,				// 복구.
+		MT_MINEINSTALL=30,			// 기뢰부설기동.
+		MT_MINESWEEP=31,			// 기뢰소해기동.
+		MT_MINESTOP=32,			// 기뢰부설/소해중지.
+		MT_SONOINSTALL=33,			// 소노브이 설치기동.
+		MT_ASSAULT = 41
+	};
+
+	// 이유선 5월 6일 추가
+	// 속력구분.
+	enum TSpeedType {
+
+		ST_MAX = 1,			// 최대 속력.
+		ST_MIN = 2,			// 최소 속력.
+
+		ST_TACT = 3,		// 작전 속력.
+		ST_ECONO = 4,		// 경제 속력.
+
+		ST_OSS = 5,			// 최적 음탐 속력.
+		ST_MSS = 6,			// 최대 음탐 속력.
+
+		ST_SUB_MAX = 7,		// 수중 최대 속력.
+		ST_SUB_MIN = 8,		// 수중 최소 속력.
+		ST_SUB_ECONO = 9	// 수중 경제 속력.
+
+	};
+
+	// 이유선 5월 6일 추가.
+	// 심도구분. ( 부상심도, 잠망경 심도, 최저 심도 )
+	enum TDepthType { DT_BUSANG = 6, DT_JAMMANG = 7, DT_MIN = 8 };
+
+	// 이유선 5월 6일 추가.
+	// 고도 구분. ( 최대 고도, 작전 고도, 순항 고도 )
+	enum THeightType { HT_MAX = 5, HT_TACT = 6, HT_SUNHANG = 7 };
+
+
+	// 세력구분.
+	enum TSide { WHITE=0, BLUE=1, RED=2, BLACK=3 };
+
+	// 장비 ON/OFF
+	enum TOnOff { ON=1, OFF=0 };
+
+	// 교전방법. 2004.04.30 이보영 수정 05.21일 이보영 좌표사격 추가
+	enum TEngageMethod { EM_FIRE_STOP=0, EM_WEAPON_FREE=1, EM_TAKE=2, EM_COMMENCE_FIRE=3, EM_WARNING_FIRE=4, EM_POINTER_FIRE=5, EM_ASSAULT = 6 };
+	// 발사모드
+	enum TEngageMode {EM_HIGH=0, EM_MEDIUM=1, EM_LOW=2};
+	// 함포유형 2004.05.06 
+	enum TGunType {MM127=0, MM90, MM76, MM40, MM30, MM20, MM20VAL, MM130, MM122, MM100, MM85, MM82, MM57, MM37, MM25, MM14};
+	// 폭뢰유형 2004.05.11 
+	enum TDepthChargeSubType { MK9=0, MK9S, RBU1200 };
+	// EngageAtomic에서 사용하는 값 2004.05.13
+	enum TEngageState { READY = 0, ENGAGE, STOP, RECHARGE, REPAIR, DESTRUCTION };
+	// 기총 유형 2004.05.17일 추가 2004.05.31일 수정
+	enum TAirGunType { M19GL=1, M16=2, M60=3 };
+	// 미사일 유형 2004.05.18일 추가
+	enum TMissileType { HRPON = 1, STYX = 2, SAMLET = 3, CSKUA = 4, MSTRL = 5, SEASP = 6, NKASM = 7, SILKWORM = 8, EXECET = 9 };
+	// RBL 모드 탐색 패턴. 2004.05.21 윤인모 추가
+	enum TRBLPattern		{ LARGE=1, MEDIUM=2, SMALL=3 };
+// 폭탄 타입 2004.05.31일 추가
+	enum TBombType { MK81=1, MK82=2, MK83, MK84, XAPAM, XBOMB, XFAE, BETAB, BL109, CBU15, CBU52, CBU58, CBU71, CBU89, CBU97,
+		            CSWAY, CSWAY_2, DMY, FB250, FB500, GBU15, GBU24, GBU27, GBU28, HOW, JDAM1, JP233, KG250, KG500, LEAFL, LVT };
+// 로켓 타입 2004.05.31일 추가
+	enum TRocketType { RK57M=1, RK275=2 };
+	// Atomic종류.
+	// 이용근 : 2004-05-03 (월) : 정비(AT_RECOVERY), 기동군수(AT_MOVESUPPLY) 추가.
+	enum TAtomicType { AT_DETECT=1, AT_ENGAGE=2, AT_DAMAGE=3, AT_RECOVERY=4, AT_MOVESUPPLY=5, AT_MOVE=6 };
+	// ## 사유코드 : 가능=1, 완료=2, 손상율 과다=3, 수리부속 부족=4
+	enum TRecoveryType { ENABLE=1, DISABLED=2, EXCESS=3, INSUFFICIENCY=4, BLUE_ONLY=5, PLATFORM=6 , HULL = 7};
+	//
+	// 이용근 : 2004-05-04 (화) : 군수 품목 유형.
+	//
+	// 탄약, 어뢰, 폭뢰, 유류, 인원, 수리부속(기동, 탐지, 무장, 통신), 물자.
+	enum TSupplyType { SUPPLY_AMMUNITION=701, SUPPLY_TORPEDO=702, SUPPLY_DEPTHCHARGE=703, SUPPLY_OIL=704, SUPPLY_CREWMAN=705,
+		SUPPLY_MOVEREPAIR=706, SUPPLY_DETECTREPAIR=707, SUPPLY_WEAPONREPAIR=708, SUPPLY_COMMREPAIR=709, SUPPLY_GOODS=710 };
+
+	// CIWS, 기총, 소병기, 20mm함포탄, 30mm함포탄, 40mm함포탄, 76mm함포탄, 127mm 함포탄.
+	enum TAmmunitionType { AMMU_GIWS=1, AMMU_AIRGUN=2, AMMU_RIFLE=3, AMMU_GUN20=4, AMMU_GUN30=5, AMMU_GUN40=6, AMMU_GUN76=7, AMMU_GUN127=8  };
+
+	// 직주어뢰, 음향어뢰, 선유도어뢰.
+	enum TTorpedoType { TORP_STRAIGHT=1, TORP_SONAR=2, TORP_LINE=3 }; // 04.05.20 교전 이보영 사용
+
+	// 일반폭뢰, 소형폭뢰.
+	enum TDepthChargeType { DC_GENERAL=1, DC_SMALL=2, DC_RBU=3 }; // 04.05.13 이보영 추가
+
+	// 경유(디젤), 가솔린.
+	enum TOilType { OIL_DIESEL=1, OIL_GASOLINE=2 };
+
+	// 인원 : 장교, 부사관, 병사.
+	enum TCrewmanType { CREW_OFFICER=1, CREW_PETTY=2, CREW_RANKS=3 };
+
+	// 수리부속 : 기동체계, 탐지체계, 무장체계, 통신체계.
+	// enum TRepairType { REPAIR_MOVE=1, REPAIR_DETECT=2, REPAIR_WEAPON=3, REPAIR_COMM=4 };
+
+	// 물자 : 청수, 주식, 부식, 잡화.
+	enum TGoodsType { GOODS_WATER=1, GOODS_STAPLE=2, GOODS_SIDEDISH=3, GOODS_MISC=4 };
+
+	//
+	// ---> 이용근 : 2004-05-04 (화).
+
+	// 이용근 : 2004-05-10 (월) 보고서 타입.
+	// 공수급 보고서, 군수현황 보고서.
+	enum TReportType { RPT_SUPPLY=400, RPT_STATE=401 };
+
+	// 손상 부위. (기동체계, 탐지체계, 무장체계, 통신체계, 선체, 부두, 활주로, 탄약저장시설, 유류저장시설, 보급품저장시설) 2004.05.13 정재욱 수정
+
+	enum TDamagePart { DP_CRAFT=1, DP_SENSOR=2, DP_WEAPON=3, DP_COMM=4, DP_HULL=5, DP_PIER=6, DP_RUNWAY=7, DP_AMMUNITION=8, DP_FUEL=9, DP_SUPPLY=10 };
+
+
+	// 인원 손상. (사망, 부상, 실종/포로) 2004. 05. 11 정재욱
+	enum TLossManType { LMT_DEATH=1, LMT_WOUND=2, LMT_MISSING=3 };
+
+
+
+
+	// 기지 타입(해군기지, 유도탄기지, 전탐기지, 해안포 기지, 비행기지) 2004. 05. 17 정재욱
+	enum TBaseType { BT_NAVY=1, BT_MISS=2, BT_SENSOR=3, BT_SEAGUN=4, BT_AIRPORT=5 };
+
+	enum TMissileSubType { MT_HARPOON=1, MT_ANTIAIR, MT_ETC};
+
+	enum TGroupMoveTyp { ILJEA, JONGJEON};
+	
+	
+	// 미사일 유형 2004.05.18일 추가
+	// HARPOON 유도탄 발사 모드. 2004.05.21 윤인모 추가
+	enum THarpoonMode		{ BOL=1, RBL=2 };
+	// RBL 모드 탐색 패턴. 2004.05.21 윤인모 추가
+	enum TRBLPattern		{ LARGE=1, MEDIUM=2, SMALL=3 };
+};
+
+#endif

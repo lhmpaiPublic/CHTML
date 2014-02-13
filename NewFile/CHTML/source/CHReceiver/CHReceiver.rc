@@ -1,0 +1,309 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 한국어 resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)\r\n"
+    "LANGUAGE 18, 1\r\n"
+    "#pragma code_page(949)\r\n"
+    "#include ""res\\CHReceiver.rc2""  // Microsoft Visual C++에서 편집되지 않은 리소스\r\n"
+    "#include ""afxres.rc""         // 표준 구성 요소\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_MAINFRAME           ICON                    "res\\CHReceiver.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_CHRECEIVER_DIALOG DIALOGEX 0, 0, 319, 203
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | DS_CENTER | WS_MINIMIZEBOX | 
+    WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_APPWINDOW
+CAPTION "CHReceiver"
+MENU IDR_CH_DEFAULTMENU
+FONT 9, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    CTEXT           "",IDC_STATIC_QUEUE,13,171,104,19,SS_CENTERIMAGE | 
+                    SS_SUNKEN
+    CTEXT           "청해 미처리 데이터 갯수",IDC_STATIC,16,153,87,14,
+                    SS_CENTERIMAGE
+    CTEXT           "",IDC_STATIC_QUEUE232,202,171,104,19,SS_CENTERIMAGE | 
+                    SS_SUNKEN
+    CTEXT           "단말기#1 미전송 데이터 갯수",IDC_STATIC,212,153,96,14,
+                    SS_CENTERIMAGE
+    PUSHBUTTON      "스트레스 테스트",IDC_BUTTON1,136,142,53,14,NOT 
+                    WS_VISIBLE | WS_DISABLED
+END
+
+IDD_DIALOG_IP DIALOGEX 0, 0, 227, 258
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "네트워크 설정"
+FONT 9, "굴림", 400, 0, 0x81
+BEGIN
+    CONTROL         "",IDC_IPADDRESS,"SysIPAddress32",WS_TABSTOP,84,23,118,
+                    16
+    EDITTEXT        IDC_EDIT_PORT,94,42,108,16,ES_CENTER | ES_AUTOHSCROLL | 
+                    ES_NUMBER
+    EDITTEXT        IDC_EDIT_PORT2,94,61,108,16,ES_CENTER | ES_AUTOHSCROLL | 
+                    ES_NUMBER
+    CONTROL         "",IDC_IPADDRESS2,"SysIPAddress32",WS_TABSTOP,84,112,118,
+                    16
+    EDITTEXT        IDC_EDIT_PORT3,84,132,108,16,ES_CENTER | ES_AUTOHSCROLL | 
+                    ES_NUMBER
+    DEFPUSHBUTTON   "확인",IDOK,57,237,50,14
+    PUSHBUTTON      "취소",IDCANCEL,116,237,50,14
+    GROUPBOX        "청해 연결",IDC_STATIC,7,7,213,79
+    RTEXT           "IP",IDC_STATIC,20,25,51,14
+    RTEXT           "Network Server IP Port",IDC_STATIC,10,47,74,14
+    RTEXT           "Network Renew IP Port",IDC_STATIC,10,66,74,14
+    GROUPBOX        "청해 단말기 설정",IDC_STATIC,7,96,213,63
+    RTEXT           "IP",IDC_STATIC,10,115,51,14
+    RTEXT           "Port",IDC_STATIC,10,137,51,14
+    CONTROL         "",IDC_IPADDRESS3,"SysIPAddress32",WS_TABSTOP,84,185,118,
+                    16
+    EDITTEXT        IDC_EDIT_PORT4,84,205,108,16,ES_CENTER | ES_AUTOHSCROLL | 
+                    ES_NUMBER
+    GROUPBOX        "연동 단말기 설정",IDC_STATIC,7,169,213,63
+    RTEXT           "IP",IDC_STATIC,10,187,51,14
+    RTEXT           "Port",IDC_STATIC,10,209,51,14
+END
+
+IDD_LOGINDLG DIALOGEX 0, 0, 219, 91
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_TOOLWINDOW
+CAPTION "해군 전쟁 연습 모델 연동 로그인"
+FONT 9, "굴림", 0, 0, 0x1
+BEGIN
+    EDITTEXT        IDC_MAIN_SN,34,22,62,12,ES_RIGHT | ES_AUTOHSCROLL
+    EDITTEXT        IDC_MAIN_ID,137,22,62,12,ES_RIGHT | ES_AUTOHSCROLL
+    EDITTEXT        IDC_MAIN_PASSWORD,189,43,18,12,ES_RIGHT | ES_PASSWORD | 
+                    ES_AUTOHSCROLL | NOT WS_VISIBLE
+    DEFPUSHBUTTON   "로그인",IDOK,109,74,50,14
+    PUSHBUTTON      "취소",IDCANCEL,161,74,50,14
+    GROUPBOX        "로그인",-1,5,3,207,64
+    LTEXT           "* 로그인은 보안을 요구합니다.",-1,16,47,97,9
+    LTEXT           "W/S. NO",-1,106,24,29,9
+    LTEXT           "SN",-1,13,24,19,9
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,1
+ PRODUCTVERSION 1,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "041203b5"
+        BEGIN
+            VALUE "CompanyName", "TODO: <회사 이름>"
+            VALUE "FileDescription", "TODO: <파일 설명>"
+            VALUE "FileVersion", "1.0.0.1"
+            VALUE "InternalName", "CHReceiver.exe"
+            VALUE "LegalCopyright", "TODO: (c) <회사 이름>.  All rights reserved."
+            VALUE "OriginalFilename", "CHReceiver.exe"
+            VALUE "ProductName", "TODO: <제품 이름>"
+            VALUE "ProductVersion", "1.0.0.1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x412, 949
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO 
+BEGIN
+    IDD_CHRECEIVER_DIALOG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 312
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 196
+    END
+
+    IDD_DIALOG_IP, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 220
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 251
+    END
+
+    IDD_LOGINDLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 3
+        RIGHTMARGIN, 216
+        TOPMARGIN, 3
+        BOTTOMMARGIN, 88
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+IDR_CH_DEFAULTMENU MENU 
+BEGIN
+    POPUP "프로그램(&F)"
+    BEGIN
+        MENUITEM "로그인(&L)",                  33813
+        MENUITEM "로그아웃(&O)",                IDM_LOGOUT, GRAYED
+        MENUITEM "운용환경설정(&S)",            IDM_PROGSETUP
+        MENUITEM SEPARATOR
+        MENUITEM "종료(&X)",                    ID_APP_EXIT
+    END
+    MENUITEM "도움말(&H)",                  ID_32774
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// HTML
+//
+
+IDR_HTML_CNETWORKDLG    HTML                    "CNetworkDlg.htm"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_232ON               BITMAP                  "res\\43.bmp"
+IDB_TCPON               BITMAP                  "res\\40.bmp"
+IDB_232OFF              BITMAP                  "res\\44.bmp"
+IDB_TCPOFF              BITMAP                  "res\\41.bmp"
+IDB_232CON              BITMAP                  "res\\45.bmp"
+IDB_TCPCON              BITMAP                  "res\\42.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE 
+BEGIN
+    IDP_SOCKETS_INIT_FAILED "Windows 소켓을 초기화하지 못했습니다."
+END
+
+STRINGTABLE 
+BEGIN
+    IDM_LOGIN               "로그인을 합니다."
+END
+
+STRINGTABLE 
+BEGIN
+    IDM_LOGOUT              "로그아웃을 합니다."
+    IDM_PROGSETUP           "운용환경 설정을 합니다."
+    IDM_FILLTER             "메세지 필터링을 설정합니다."
+END
+
+STRINGTABLE 
+BEGIN
+    ID_APP_EXIT             "정말 끝낼지를 묻고 응용 프로그램을 끝냅니다.\n끝내기"
+END
+
+#endif    // 한국어 resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+LANGUAGE 18, 1
+#pragma code_page(949)
+#include "res\CHReceiver.rc2"  // Microsoft Visual C++에서 편집되지 않은 리소스
+#include "afxres.rc"         // 표준 구성 요소
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+
