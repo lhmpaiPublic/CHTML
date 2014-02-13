@@ -1,0 +1,31 @@
+Microsoft Visual Studio Solution File, Format Version 8.00
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "CHWarComm", "CHWarComm\CHWarComm.vcproj", "{24BC0BAD-94DB-449A-9C54-190A5A9E768B}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "KNCCSToCH", "KNCCSToCH\KNCCSToCH.vcproj", "{FD6956A0-510A-43F9-84A2-CD78A50AB029}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfiguration) = preSolution
+		Debug = Debug
+		Release = Release
+	EndGlobalSection
+	GlobalSection(ProjectDependencies) = postSolution
+	EndGlobalSection
+	GlobalSection(ProjectConfiguration) = postSolution
+		{24BC0BAD-94DB-449A-9C54-190A5A9E768B}.Debug.ActiveCfg = Debug|Win32
+		{24BC0BAD-94DB-449A-9C54-190A5A9E768B}.Debug.Build.0 = Debug|Win32
+		{24BC0BAD-94DB-449A-9C54-190A5A9E768B}.Release.ActiveCfg = Release|Win32
+		{24BC0BAD-94DB-449A-9C54-190A5A9E768B}.Release.Build.0 = Release|Win32
+		{FD6956A0-510A-43F9-84A2-CD78A50AB029}.Debug.ActiveCfg = Debug|Win32
+		{FD6956A0-510A-43F9-84A2-CD78A50AB029}.Debug.Build.0 = Debug|Win32
+		{FD6956A0-510A-43F9-84A2-CD78A50AB029}.Release.ActiveCfg = Release|Win32
+		{FD6956A0-510A-43F9-84A2-CD78A50AB029}.Release.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+	EndGlobalSection
+	GlobalSection(ExtensibilityAddIns) = postSolution
+	EndGlobalSection
+EndGlobal
