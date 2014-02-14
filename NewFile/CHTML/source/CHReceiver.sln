@@ -3,15 +3,8 @@ Microsoft Visual Studio Solution File, Format Version 10.00
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "CHWarComm", "CHWarComm\CHWarComm.vcproj", "{24BC0BAD-94DB-449A-9C54-190A5A9E768B}"
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "CHWarGamePacket", "CHWarGamePacket\CHWarGamePacket.vcproj", "{0C64DA20-8B0B-40F4-947C-2A4FA0ECBAE2}"
-	ProjectSection(ProjectDependencies) = postProject
-		{24BC0BAD-94DB-449A-9C54-190A5A9E768B} = {24BC0BAD-94DB-449A-9C54-190A5A9E768B}
-	EndProjectSection
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "CHReceiver", "CHReceiver\CHReceiver.vcproj", "{E6603912-30A8-4EF6-ACBB-BBF23EF57D1F}"
-	ProjectSection(ProjectDependencies) = postProject
-		{0C64DA20-8B0B-40F4-947C-2A4FA0ECBAE2} = {0C64DA20-8B0B-40F4-947C-2A4FA0ECBAE2}
-		{24BC0BAD-94DB-449A-9C54-190A5A9E768B} = {24BC0BAD-94DB-449A-9C54-190A5A9E768B}
-	EndProjectSection
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
